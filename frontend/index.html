@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-top">
+                <h1>News Dashboard</h1>
+                <div class="header-controls">
+                    <button id="refreshBtn" class="btn-refresh" onclick="refreshAll()">Refresh</button>
+                </div>
+            </div>
+            <div class="ticker-wrap">
+                <div class="ticker" id="ticker"></div>
+            </div>
+        </header>
+
+        <div class="stats-bar" id="statsBar">
+            <div class="stat-item" id="statTotal">Articles: 0</div>
+            <div class="stat-item" id="statSources">Sources: 0</div>
+            <div class="stat-item" id="statUpdated">Mis à jour: --</div>
+        </div>
+
+        <nav class="categories" id="categories">
+            <button class="cat-btn active" data-cat="dashboard">Dashboard</button>
+        </nav>
+
+        <main id="mainContent">
+            <div class="loading">Chargement des actualités...</div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
