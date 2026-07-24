@@ -713,7 +713,7 @@ def ask_deepseek(messages):
     try:
         r = requests.post(f"{DEEPSEEK_API_URL}/v1/chat/completions",
             headers={'Authorization': f'Bearer {DEEPSEEK_API_KEY}', 'Content-Type': 'application/json'},
-            json={'model': 'deepseek-chat', 'messages': messages, 'temperature': 0.7, 'max_tokens': 500},
+            json={'model': 'deepseek-v4-flash', 'messages': messages, 'temperature': 0.7, 'max_tokens': 500},
             timeout=30)
         return r.json().get('choices', [{}])[0].get('message', {}).get('content', '')
     except:
